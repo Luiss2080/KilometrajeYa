@@ -1,83 +1,277 @@
-# Plan de desarrollo de KilometrajeYa
+# Plan de desarrollo — KilometrajeYa
 
-Ya programado: lista y alta, pantalla de detalle y formularios (vehículos con servicios y costo de mantenimiento). Falta probarlo en un teléfono. Ver [ESTADO.md](ESTADO.md).
+Guía para construir la propuesta **fase por fase**. Complementa a [ROADMAP.md](ROADMAP.md) (qué y cuándo), [PROPUESTA.md](PROPUESTA.md) (qué debe hacer la app) y [BACKLOG.md](BACKLOG.md) (issues).
+
+> Panel de flota con vencimientos y costo por kilómetro.
+
+La base ya está programada: proyecto Expo, SQLite, lista, alta, detalle y formularios (ver [ESTADO.md](ESTADO.md)). Falta probarla en un teléfono.
 
 ## Forma de trabajo
-1. Una rama por fase y commits chicos (`feat:`, `fix:`, `test:`, `docs:`).
-2. Primero la lógica y su prueba, después la pantalla.
-3. Probar en el teléfono al terminar cada tarea.
 
-**Terminado significa:** `npx tsc --noEmit` y `npm test` sin errores, funciona en modo avión lo que no dependa de un servidor, los datos persisten y los textos están en español.
+1. **Una fase por rama:** `git checkout -b fase-N-nombre`.
+2. **Un issue por tarea** (usá los títulos de abajo) y un milestone por fase.
+3. **Commits chicos** con prefijo: `feat:`, `fix:`, `test:`, `docs:`, `chore:`.
+4. **Pull request al cerrar la fase** con los criterios de salida marcados.
+5. **Primero la lógica pura y sus pruebas** (en `src/lib/`), después la pantalla.
+6. **Probá en el teléfono** al terminar cada tarea de pantalla.
 
-Duración estimada: **28 días** de trabajo (el piloto incluye dos semanas de uso).
+### Definición de «terminado»
+- [ ] `npx tsc --noEmit` y `npm test` sin errores.
+- [ ] Funciona en modo avión todo lo que no dependa de un servidor.
+- [ ] Estados vacíos, de carga y de error resueltos, con textos en español.
+- [ ] Los datos persisten al reiniciar la app.
+- [ ] La regla de negocio tiene prueba o verificación manual anotada.
+- [ ] CHANGELOG actualizado.
 
-## Fase 1: Completar la base
+## Calendario sugerido
 
-**Objetivo:** Dejar lo programado usable a diario. **Estimación:** 4 días. **Rama:** `fase-1`.
+| Fase | Nombre | Días | Acumulado | Tareas |
+|---|---|---|---|---|
+| 1 | Completar la base | 4 | 4 | 7 |
+| 2 | Núcleo de la propuesta | 7 | 11 | 15 |
+| 3 | Diferenciador | 5 | 16 | 10 |
+| 4 | Piloto y lanzamiento | 12 | 28 | 8 |
 
-### F1-T1 Probar la base en un teléfono (1 d)
-- [ ] Creo y consulto registros en modo avión sin errores
+Total: **28 días**. Si una fase se pasa del doble, recortá alcance dentro de la fase en lugar de saltar a la siguiente.
 
-### F1-T2 Editar y borrar registros (3 d)
-- [ ] Corrijo o elimino un registro, con confirmación antes de borrar
+---
 
-## Fase 2: Núcleo de la propuesta
+## Fase 1 — Completar la base
 
-**Objetivo:** Construir lo que el cliente usa cada semana. **Estimación:** 7 días. **Rama:** `fase-2`.
+**Estimación:** 4 días. **Rama sugerida:** `fase-1-completar-la-base`.
 
-### F2-T1 Registro de odómetro (2 d)
-- [ ] Datos: tablas, migración y consultas necesarias (solo agregar al arreglo de migraciones)
-- [ ] Lógica: regla en `src/lib/` con su prueba
-- [ ] Pantalla: flujo completo con estados vacíos y errores en español
-- [ ] Verificar en un teléfono en modo avión
+**Objetivo:** Dejar lo ya programado verificado en un teléfono y permitir corregir errores de carga.
 
-**Se acepta cuando:** No se acepta una lectura menor a la anterior.
+**Historias que se completan:** ninguna (preparación y entrega).
 
-### F2-T2 Alertas de mantenimiento (3 d)
-- [ ] Datos: tablas, migración y consultas necesarias (solo agregar al arreglo de migraciones)
-- [ ] Lógica: regla en `src/lib/` con su prueba
-- [ ] Pantalla: flujo completo con estados vacíos y errores en español
-- [ ] Verificar en un teléfono en modo avión
+**Tareas**
+- [ ] **F1-T1** Instalar dependencias (npm install) y abrir la app en Expo Go (1 h)
+- [ ] **F1-T2** Probar alta, lista y detalle en modo avión y anotar fallas (2 h)
+- [ ] **F1-T3** Revisar que la base se cree y migre sola en una instalación limpia (3 h)
+- [ ] **F1-T4** Editar registros reutilizando el formulario, con validación (7 h)
+- [ ] **F1-T5** Borrar registros con confirmación y borrado de sus datos relacionados (5 h)
+- [ ] **F1-T6** Pruebas de las funciones de edición y borrado (4 h)
+- [ ] **F1-T7** Actualizar ESTADO.md y CHANGELOG (2 h)
 
-**Se acepta cuando:** Se avisa antes de llegar al kilometraje del servicio.
+**Criterio de salida**
+- [ ] Creo, edito, borro y consulto en modo avión sin errores.
+- [ ] Los datos siguen ahí al reiniciar la app.
+- [ ] Definición de «terminado» cumplida.
 
-### F2-T3 Vencimiento de documentos (2 d)
-- [ ] Datos: tablas, migración y consultas necesarias (solo agregar al arreglo de migraciones)
-- [ ] Lógica: regla en `src/lib/` con su prueba
-- [ ] Pantalla: flujo completo con estados vacíos y errores en español
-- [ ] Verificar en un teléfono en modo avión
+---
 
-**Se acepta cuando:** Veo seguro e inspección por vencer.
+## Fase 2 — Núcleo de la propuesta
 
-## Fase 3: Diferenciador
+**Estimación:** 7 días. **Rama sugerida:** `fase-2-nucleo-de-la-propuesta`.
 
-**Objetivo:** Construir lo que justifica pagar por la app. **Estimación:** 5 días. **Rama:** `fase-3`.
+**Objetivo:** Construir lo que el cliente usa cada semana.
 
-### F3-T1 Gastos por vehículo (2 d)
-- [ ] Datos: tablas, migración y consultas necesarias (solo agregar al arreglo de migraciones)
-- [ ] Lógica: regla en `src/lib/` con su prueba
-- [ ] Pantalla: flujo completo con estados vacíos y errores en español
-- [ ] Verificar en un teléfono en modo avión
+**Historias que se completan:** HU-01 (Registro de odómetro), HU-02 (Alertas de mantenimiento), HU-03 (Vencimiento de documentos).
 
-**Se acepta cuando:** Cada gasto tiene categoría, fecha y monto.
+### HU-01 — Registro de odómetro
 
-### F3-T2 Costo por kilómetro (3 d)
-- [ ] Datos: tablas, migración y consultas necesarias (solo agregar al arreglo de migraciones)
-- [ ] Lógica: regla en `src/lib/` con su prueba
-- [ ] Pantalla: flujo completo con estados vacíos y errores en español
-- [ ] Verificar en un teléfono en modo avión
+**Como** encargado de flota **quiero** registro de odómetro **para** basar todo en el uso real.
 
-**Se acepta cuando:** El costo es gasto del período entre kilómetros recorridos.
+- **Datos sugeridos:** `lecturas(vehiculo_id, km, fecha, foto_uri)`
+- **Pantalla:** Carga rápida e historial
+- **Caso borde:** No se acepta una lectura menor a la anterior
 
-## Fase 4: Piloto y lanzamiento
+**Tareas**
+- [ ] **F2-T1** Datos (lecturas(vehiculo_id, km, fecha, foto_uri)) con migración y consultas (2.5 h)
+- [ ] **F2-T2** Reglas en src/lib/ con pruebas, incluido el caso «No se acepta una lectura menor a la anterior» (3 h)
+- [ ] **F2-T3** Pantalla (Carga rápida e historial) (4 h)
+- [ ] **F2-T4** Estados vacíos, carga y errores con mensajes en español (1 h)
+- [ ] **F2-T5** Verificación manual de HU-01 en un teléfono y CHANGELOG (1 h)
 
-**Objetivo:** Validar con clientes reales y publicar. **Estimación:** 12 días. **Rama:** `fase-4`.
+**Pruebas de aceptación manuales**
+- [ ] Dado que uso la app, cuando cargo una lectura, entonces queda con fecha y actualiza el vehículo.
+- [ ] Caso borde: No se acepta una lectura menor a la anterior.
+- [ ] Cierro y vuelvo a abrir la app: lo registrado sigue ahí.
 
-### F4-T1 Piloto con 1 a 3 clientes (10 d)
-- [ ] Usan la app dos semanas y anoto qué falta
+### HU-02 — Alertas de mantenimiento
 
-### F4-T2 APK y release v1.0.0 (2 d)
-- [ ] El APK instala y funciona en un teléfono limpio
+**Como** encargado de flota **quiero** alertas de mantenimiento **para** evitar averías.
 
-## Si te trabás
-Más de dos horas sin avanzar: reducí la tarea al caso mínimo y anotá lo que quedó fuera en el backlog.
+- **Datos sugeridos:** `planes(vehiculo_id, tarea, cada_km, ultimo_km)`
+- **Pantalla:** Panel de mantenimiento
+- **Caso borde:** Registrar el servicio reinicia el contador
+
+**Tareas**
+- [ ] **F2-T6** Datos (planes(vehiculo_id, tarea, cada_km, ultimo_km)) con migración y consultas (3.5 h)
+- [ ] **F2-T7** Reglas en src/lib/ con pruebas, incluido el caso «Registrar el servicio reinicia el contador» (4.5 h)
+- [ ] **F2-T8** Pantalla (Panel de mantenimiento) (6.5 h)
+- [ ] **F2-T9** Estados vacíos, carga y errores con mensajes en español (2 h)
+- [ ] **F2-T10** Verificación manual de HU-02 en un teléfono y CHANGELOG (2 h)
+
+**Pruebas de aceptación manuales**
+- [ ] Dado que uso la app, cuando un vehículo se acerca al kilometraje, entonces aparece como próximo o vencido.
+- [ ] Caso borde: Registrar el servicio reinicia el contador.
+- [ ] Cierro y vuelvo a abrir la app: lo registrado sigue ahí.
+
+### HU-03 — Vencimiento de documentos
+
+**Como** encargado de flota **quiero** vencimiento de documentos **para** no circular con papeles vencidos.
+
+- **Datos sugeridos:** `documentos(vehiculo_id, tipo, vence)`
+- **Pantalla:** Documentos por vehículo
+- **Caso borde:** Renovar cancela el aviso anterior
+
+**Tareas**
+- [ ] **F2-T11** Datos (documentos(vehiculo_id, tipo, vence)) con migración y consultas (2.5 h)
+- [ ] **F2-T12** Reglas en src/lib/ con pruebas, incluido el caso «Renovar cancela el aviso anterior» (3 h)
+- [ ] **F2-T13** Pantalla (Documentos por vehículo) (4 h)
+- [ ] **F2-T14** Estados vacíos, carga y errores con mensajes en español (1 h)
+- [ ] **F2-T15** Verificación manual de HU-03 en un teléfono y CHANGELOG (1 h)
+
+**Pruebas de aceptación manuales**
+- [ ] Dado que uso la app, cuando cargo seguro e inspección, entonces recibo aviso antes del vencimiento.
+- [ ] Caso borde: Renovar cancela el aviso anterior.
+- [ ] Cierro y vuelvo a abrir la app: lo registrado sigue ahí.
+
+**Criterio de salida**
+- [ ] HU-01: queda con fecha y actualiza el vehículo.
+- [ ] HU-02: aparece como próximo o vencido.
+- [ ] HU-03: recibo aviso antes del vencimiento.
+- [ ] Definición de «terminado» cumplida.
+
+---
+
+## Fase 3 — Diferenciador
+
+**Estimación:** 5 días. **Rama sugerida:** `fase-3-diferenciador`.
+
+**Objetivo:** Construir lo que justifica pagar por la app.
+
+**Historias que se completan:** HU-04 (Gastos por vehículo), HU-05 (Costo por kilómetro).
+
+### HU-04 — Gastos por vehículo
+
+**Como** encargado de flota **quiero** gastos por vehículo **para** saber cuánto cuesta cada uno.
+
+- **Datos sugeridos:** `gastos(vehiculo_id, categoria, monto, fecha)`
+- **Pantalla:** Gastos con filtros
+- **Caso borde:** No se aceptan montos en cero o negativos
+
+**Tareas**
+- [ ] **F3-T1** Datos (gastos(vehiculo_id, categoria, monto, fecha)) con migración y consultas (2.5 h)
+- [ ] **F3-T2** Reglas en src/lib/ con pruebas, incluido el caso «No se aceptan montos en cero o negativos» (3 h)
+- [ ] **F3-T3** Pantalla (Gastos con filtros) (4 h)
+- [ ] **F3-T4** Estados vacíos, carga y errores con mensajes en español (1 h)
+- [ ] **F3-T5** Verificación manual de HU-04 en un teléfono y CHANGELOG (1 h)
+
+**Pruebas de aceptación manuales**
+- [ ] Dado que uso la app, cuando registro combustible o reparación, entonces queda con categoría y monto.
+- [ ] Caso borde: No se aceptan montos en cero o negativos.
+- [ ] Cierro y vuelvo a abrir la app: lo registrado sigue ahí.
+
+### HU-05 — Costo por kilómetro
+
+**Como** encargado de flota **quiero** costo por kilómetro **para** comparar vehículos.
+
+- **Datos sugeridos:** `consulta de gastos y lecturas`
+- **Pantalla:** Comparación de flota y CSV
+- **Caso borde:** Con menos de dos lecturas se indica que faltan datos
+
+**Tareas**
+- [ ] **F3-T6** Datos (consulta de gastos y lecturas) con migración y consultas (3.5 h)
+- [ ] **F3-T7** Reglas en src/lib/ con pruebas, incluido el caso «Con menos de dos lecturas se indica que faltan datos» (4.5 h)
+- [ ] **F3-T8** Pantalla (Comparación de flota y CSV) (6.5 h)
+- [ ] **F3-T9** Estados vacíos, carga y errores con mensajes en español (2 h)
+- [ ] **F3-T10** Verificación manual de HU-05 en un teléfono y CHANGELOG (2 h)
+
+**Pruebas de aceptación manuales**
+- [ ] Dado que uso la app, cuando elijo un período, entonces veo gasto dividido entre km recorridos.
+- [ ] Caso borde: Con menos de dos lecturas se indica que faltan datos.
+- [ ] Cierro y vuelvo a abrir la app: lo registrado sigue ahí.
+
+**Criterio de salida**
+- [ ] HU-04: queda con categoría y monto.
+- [ ] HU-05: veo gasto dividido entre km recorridos.
+- [ ] Definición de «terminado» cumplida.
+
+---
+
+## Fase 4 — Piloto y lanzamiento
+
+**Estimación:** 12 días. **Rama sugerida:** `fase-4-piloto-y-lanzamiento`.
+
+**Objetivo:** Validar con clientes reales y publicar la versión 1.0.0.
+
+**Historias que se completan:** ninguna (preparación y entrega).
+
+**Tareas**
+- [ ] **F4-T1** Preparar datos de ejemplo y guía de uso de una página (4 h)
+- [ ] **F4-T2** Respaldo y restauración de la base antes de entregar la app a un cliente (8 h)
+- [ ] **F4-T3** Generar el APK (configurar EAS o compilación local) (6 h)
+- [ ] **F4-T4** Instalar en 1 a 3 clientes piloto y explicar el uso (8 h)
+- [ ] **F4-T5** Seguimiento semanal durante dos semanas y registro de problemas (20 h)
+- [ ] **F4-T6** Corregir los errores del piloto (18 h)
+- [ ] **F4-T7** Íconos, nombre, textos y capturas para el README (5 h)
+- [ ] **F4-T8** Publicar el release v1.0.0 y anotar precio acordado (3 h)
+
+**Criterio de salida**
+- [ ] El APK instala y funciona en un teléfono limpio.
+- [ ] Al menos un cliente usó la app dos semanas y dijo cuánto pagaría.
+- [ ] Definición de «terminado» cumplida.
+
+---
+
+## Lanzamiento (v1.0.0)
+- [ ] Revisar todas las historias de [PROPUESTA.md](PROPUESTA.md) y marcar sus criterios.
+- [ ] Capturas de pantalla para el README.
+- [ ] Revisar textos, íconos y nombre en `app.json`.
+- [ ] Probar el APK en un teléfono limpio, sin Expo Go.
+- [ ] Publicar el release con el APK.
+- [ ] Pasar las ideas pendientes a issues para la versión 1.1.
+
+## Plantilla de issue
+```
+Título: [F2-T1] <tarea>
+Fase: N — <nombre>
+Historia: HU-XX
+Criterios:
+- [ ] ...
+Notas técnicas: ...
+```
+
+## Cronograma día por día (fases 1 a 3)
+
+Jornadas de 6 horas efectivas. Si un día se atrasa, mové la tarea al siguiente, no la saltees.
+
+### Fase 1 — Completar la base
+- **Día 1:** `F1-T1` Instalar dependencias (npm install) y abrir la app en Expo Go (1 h); `F1-T2` Probar alta, lista y detalle en modo avión y anotar fallas (2 h); `F1-T3` Revisar que la base se cree y migre sola en una instalación limpia (3 h).
+- **Día 2:** `F1-T4` Editar registros reutilizando el formulario, con validación (6 h).
+- **Día 3:** `F1-T4` Editar registros reutilizando el formulario, con validación (1 h); `F1-T5` Borrar registros con confirmación y borrado de sus datos relacionados (5 h).
+- **Día 4:** `F1-T6` Pruebas de las funciones de edición y borrado (4 h); `F1-T7` Actualizar ESTADO.md y CHANGELOG (2 h).
+
+### Fase 2 — Núcleo de la propuesta
+- **Día 5:** `F2-T1` Registro de odómetro: datos (lecturas(vehiculo_id, km, fecha, foto_uri)) con migración y consultas (2.5 h); `F2-T2` Registro de odómetro: reglas en src/lib/ con pruebas, incluido el caso «No se acepta una lectura menor a la anterior» (3 h); `F2-T3` Registro de odómetro: pantalla (Carga rápida e historial) (0.5 h).
+- **Día 6:** `F2-T3` Registro de odómetro: pantalla (Carga rápida e historial) (3.5 h); `F2-T4` Registro de odómetro: estados vacíos, carga y errores con mensajes en español (1 h); `F2-T5` Registro de odómetro: verificación manual de HU-01 en un teléfono y CHANGELOG (1 h); `F2-T6` Alertas de mantenimiento: datos (planes(vehiculo_id, tarea, cada_km, ultimo_km)) con migración y consultas (0.5 h).
+- **Día 7:** `F2-T6` Alertas de mantenimiento: datos (planes(vehiculo_id, tarea, cada_km, ultimo_km)) con migración y consultas (3 h); `F2-T7` Alertas de mantenimiento: reglas en src/lib/ con pruebas, incluido el caso «Registrar el servicio reinicia el contador» (3 h).
+- **Día 8:** `F2-T7` Alertas de mantenimiento: reglas en src/lib/ con pruebas, incluido el caso «Registrar el servicio reinicia el contador» (1.5 h); `F2-T8` Alertas de mantenimiento: pantalla (Panel de mantenimiento) (4.5 h).
+- **Día 9:** `F2-T8` Alertas de mantenimiento: pantalla (Panel de mantenimiento) (2 h); `F2-T9` Alertas de mantenimiento: estados vacíos, carga y errores con mensajes en español (2 h); `F2-T10` Alertas de mantenimiento: verificación manual de HU-02 en un teléfono y CHANGELOG (2 h).
+- **Día 10:** `F2-T11` Vencimiento de documentos: datos (documentos(vehiculo_id, tipo, vence)) con migración y consultas (2.5 h); `F2-T12` Vencimiento de documentos: reglas en src/lib/ con pruebas, incluido el caso «Renovar cancela el aviso anterior» (3 h); `F2-T13` Vencimiento de documentos: pantalla (Documentos por vehículo) (0.5 h).
+- **Día 11:** `F2-T13` Vencimiento de documentos: pantalla (Documentos por vehículo) (3.5 h); `F2-T14` Vencimiento de documentos: estados vacíos, carga y errores con mensajes en español (1 h); `F2-T15` Vencimiento de documentos: verificación manual de HU-03 en un teléfono y CHANGELOG (1 h); `F3-T1` Gastos por vehículo: datos (gastos(vehiculo_id, categoria, monto, fecha)) con migración y consultas (0.5 h).
+
+### Fase 3 — Diferenciador
+- **Día 12:** `F3-T1` Gastos por vehículo: datos (gastos(vehiculo_id, categoria, monto, fecha)) con migración y consultas (2 h); `F3-T2` Gastos por vehículo: reglas en src/lib/ con pruebas, incluido el caso «No se aceptan montos en cero o negativos» (3 h); `F3-T3` Gastos por vehículo: pantalla (Gastos con filtros) (1 h).
+- **Día 13:** `F3-T3` Gastos por vehículo: pantalla (Gastos con filtros) (3 h); `F3-T4` Gastos por vehículo: estados vacíos, carga y errores con mensajes en español (1 h); `F3-T5` Gastos por vehículo: verificación manual de HU-04 en un teléfono y CHANGELOG (1 h); `F3-T6` Costo por kilómetro: datos (consulta de gastos y lecturas) con migración y consultas (1 h).
+- **Día 14:** `F3-T6` Costo por kilómetro: datos (consulta de gastos y lecturas) con migración y consultas (2.5 h); `F3-T7` Costo por kilómetro: reglas en src/lib/ con pruebas, incluido el caso «Con menos de dos lecturas se indica que faltan datos» (3.5 h).
+- **Día 15:** `F3-T7` Costo por kilómetro: reglas en src/lib/ con pruebas, incluido el caso «Con menos de dos lecturas se indica que faltan datos» (1 h); `F3-T8` Costo por kilómetro: pantalla (Comparación de flota y CSV) (5 h).
+- **Día 16:** `F3-T8` Costo por kilómetro: pantalla (Comparación de flota y CSV) (1.5 h); `F3-T9` Costo por kilómetro: estados vacíos, carga y errores con mensajes en español (2 h); `F3-T10` Costo por kilómetro: verificación manual de HU-05 en un teléfono y CHANGELOG (2 h).
+
+### Fase 4 — Piloto y lanzamiento
+- **Primeros 3 días:** datos de ejemplo, respaldo y APK.
+- **Dos semanas de piloto:** instalar, acompañar una vez por semana y anotar problemas.
+- **Últimos días:** corregir, preparar capturas y publicar.
+
+## Rutina diaria
+1. Releé la tarea del día en [BACKLOG.md](BACKLOG.md) y su historia en [PROPUESTA.md](PROPUESTA.md).
+2. Escribí primero la prueba de la lógica, después el código.
+3. Probá en el teléfono antes del commit.
+4. Cerrá con un commit, el issue marcado y una línea en el CHANGELOG.
+
+## Qué hacer si te trabás
+- Más de 2 horas sin avanzar: reducí al caso mínimo y anotá lo que quedó fuera como issue `mejora`.
+- Duda de alcance: [PROPUESTA.md](PROPUESTA.md); si no está, no entra en la 1.0.
+- Duda de reglas de la versión base: [SPEC.md](SPEC.md).
