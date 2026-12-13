@@ -12,6 +12,16 @@
 
 ---
 
+## 💡 Propuesta
+
+Panel de flota con vencimientos y costo por kilómetro.
+
+**Para:** Empresas de reparto y transporte · **Estado:** propuesta, aún sin construir
+
+📋 [Especificación](docs/SPEC.md) · 🗺️ [Plan de trabajo](docs/PLAN.md)
+
+> La especificación y el plan amplían las características y el roadmap de abajo. Las funciones compartidas entre varios dispositivos necesitarán un servidor.
+
 ## 🚀 Características
 
 - Vehículos con kilometraje actual y lecturas de odómetro.
