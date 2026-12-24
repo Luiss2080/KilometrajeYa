@@ -1,54 +1,55 @@
 <div align="center">
-
-<img src="docs/assets/logo.svg" alt="KilometrajeYa" width="96" height="96"/>
-
-# KilometrajeYa
-
-**Panel de flota con vencimientos y costo por kilómetro.**
-
-<p>
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo" alt="Expo"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react" alt="React_Native"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Licencia-MIT-green?style=for-the-badge" alt="Licencia-MIT"/>
-</p>
-
-[💡 Propuesta](#-propuesta) · [📱 Capturas](#-capturas) · [🚀 Características](#-características) · [📝 Cómo se usa](#-cómo-se-usa) · [🧰 Stack](#-stack) · [📂 Estructura](#-estructura) · [🔧 Configuración](#-configuración) · [🧪 Pruebas](#-pruebas) · [🤝 Contribuir](#-contribuir) · [📄 Licencia](#-licencia)
-
+  <img src="docs/assets/logo.svg" width="96" alt="Logo de KilometrajeYa" />
+  <h1>KilometrajeYa</h1>
+  <p><b>Panel de flota con vencimientos y costo por kilómetro.</b></p>
+  <img src="https://img.shields.io/badge/estado-en%20desarrollo-orange?style=for-the-badge" alt="Estado: en desarrollo" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo" alt="Expo" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react" alt="React_Native" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Licencia-MIT-green?style=for-the-badge" alt="Licencia-MIT" />
+  <img src="https://img.shields.io/github/last-commit/Luiss2080/KilometrajeYa" alt="Último commit" />
+  <img src="https://img.shields.io/badge/PRs-bienvenidos-brightgreen.svg" alt="PRs bienvenidos" />
+  <p>
+    <a href="#-inicio-rápido">Inicio rápido</a> ·
+    <a href="#-características">Características</a> ·
+    <a href="#️-arquitectura">Arquitectura</a> ·
+    <a href="#-pruebas">Pruebas</a> ·
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
+  </p>
 </div>
 
----
-
-## 💡 Propuesta
-
-Panel de flota con vencimientos y costo por kilómetro.
+**KilometrajeYa** es una app móvil para Android e iOS que funciona sin conexión: los datos quedan en el teléfono.
 
 **Para:** Empresas de reparto y transporte · **Estado:** en desarrollo (base programada y ejecutada en versión web, sin probar en teléfono)
 
-## 📱 Capturas
+## 🎬 Vista rápida
 
-| Inicio | Formulario | Detalle |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/inicio.png" width="240" alt="Lista de registros de KilometrajeYa"/> | <img src="docs/screenshots/nuevo.png" width="240" alt="Formulario para registrar vehículo"/> | <img src="docs/screenshots/detalle.png" width="240" alt="Detalle de un registro de KilometrajeYa"/> |
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="docs/screenshots/inicio.png"><img src="docs/screenshots/inicio.png" width="100%" alt="Lista de registros de KilometrajeYa" /></a><br /><sub>Inicio</sub></td>
+    <td align="center" valign="top" width="33%"><a href="docs/screenshots/nuevo.png"><img src="docs/screenshots/nuevo.png" width="100%" alt="Formulario para registrar vehículo" /></a><br /><sub>Formulario</sub></td>
+    <td align="center" valign="top" width="33%"><a href="docs/screenshots/detalle.png"><img src="docs/screenshots/detalle.png" width="100%" alt="Detalle de un registro de KilometrajeYa" /></a><br /><sub>Detalle</sub></td>
+  </tr>
+</table>
 
 Capturas de la app ejecutada en su versión web, a tamaño de teléfono y con datos de ejemplo. En Android o iOS puede verse con pequeñas diferencias.
 
-## 🚀 Características
+Flujo principal:
 
-### Ya programado
-- Lista y alta, pantalla de detalle y formularios: vehículos con servicios y costo de mantenimiento.
-- Base de datos local SQLite y validaciones con pruebas.
+```text
+Inicio (lista) → Registrar → Detalle → agregar datos y ver el resumen
+```
 
-### Planificado
-- [ ] Editar y borrar registros
-- [ ] Registro de odómetro
-- [ ] Alertas de mantenimiento
-- [ ] Vencimiento de documentos
-- [ ] Gastos por vehículo
-- [ ] Costo por kilómetro
+## ✨ Características
 
-## 📝 Cómo se usa
+| Característica | Detalle |
+|---|---|
+| Lista y alta, pantalla de detalle y formularios | Vehículos con servicios y costo de mantenimiento |
+| Base de datos local SQLite y validaciones con pruebas | Programado |
+
+### 📝 Cómo se usa
 
 1. En **Inicio**, toca **Registrar vehículo** y completa el formulario.
 2. Toca un registro de la lista para volver a abrirlo; al guardar uno nuevo se abre solo.
@@ -79,7 +80,14 @@ Capturas de la app ejecutada en su versión web, a tamaño de teléfono y con da
 - Cada servicio puede guardar el próximo kilometraje y la próxima fecha, pero la app todavía no avisa.
 - Los datos se guardan solo en el dispositivo: no hay cuentas, servidor ni copia de seguridad.
 
-## 🧰 Stack
+## 🏗️ Arquitectura
+
+```mermaid
+flowchart LR
+    P["Pantallas<br/>app/ (Expo Router)"] --> C["Componentes y reglas<br/>src/components y src/lib"]
+    C --> D["Consultas<br/>src/db"]
+    D --> S[("SQLite<br/>en el dispositivo")]
+```
 
 | Capa | Tecnología |
 |---|---|
@@ -88,18 +96,10 @@ Capturas de la app ejecutada en su versión web, a tamaño de teléfono y con da
 | Datos | SQLite local (expo-sqlite) |
 | Pruebas | Jest |
 
-## 🗺️ Roadmap
+<details>
+<summary>Estructura de carpetas</summary>
 
-1. Completar la base (4 días)
-2. Núcleo de la propuesta (7 días)
-3. Diferenciador (5 días)
-4. Piloto y lanzamiento (12 días)
-
-📋 [Propuesta](docs/PROPUESTA.md) · [Especificación base](docs/SPEC.md) · [Plan](docs/PLAN.md) · [Planning](docs/PLANNING.md) · [Roadmap](docs/ROADMAP.md) · [Backlog](docs/BACKLOG.md) · [Estado del código](docs/ESTADO.md)
-
-## 📂 Estructura
-
-```
+```text
 KilometrajeYa/
 ├── app/        # Pantallas y rutas
 ├── src/        # Base de datos, componentes y lógica
@@ -107,16 +107,26 @@ KilometrajeYa/
 └── .github/    # CI y plantillas
 ```
 
-## 🔧 Configuración
+</details>
 
-Requisitos: Node.js 20+ y Expo Go o un emulador.
+## 🚀 Inicio rápido
 
-```bash
-git clone https://github.com/Luiss2080/KilometrajeYa.git
-cd KilometrajeYa
-npm install
-npx expo start
-```
+| Requisito | Versión |
+|---|---|
+| Node.js | 20 o superior |
+| Teléfono o emulador | Expo Go, o un emulador de Android o iOS |
+
+1. Clona el repositorio e instala las dependencias.
+   ```bash
+   git clone https://github.com/Luiss2080/KilometrajeYa.git
+   cd KilometrajeYa
+   npm install
+   ```
+2. Levanta la app.
+   ```bash
+   npx expo start
+   ```
+3. Escanea el código QR con Expo Go, o abre un emulador desde la misma terminal.
 
 ## 🧪 Pruebas
 
@@ -124,6 +134,32 @@ npx expo start
 npm test
 npx tsc --noEmit
 ```
+
+## 🔒 Seguridad
+
+- Los datos se guardan solo en el dispositivo, en una base SQLite local. No hay servidor, cuentas ni sincronización.
+- La app no pide contraseña: quien tenga el teléfono desbloqueado puede ver los registros.
+- No hay copia de seguridad: si se borra la app o se pierde el teléfono, se pierden los datos.
+- Los problemas de seguridad se informan según la [política de seguridad](SECURITY.md).
+
+## 🚧 Lo que todavía no existe
+
+- Editar y borrar registros.
+- Registro de odómetro.
+- Alertas de mantenimiento.
+- Vencimiento de documentos.
+- Gastos por vehículo.
+- Costo por kilómetro.
+- Prueba en un teléfono real: hasta ahora se ejecutó en la versión web.
+
+### 🗺️ Roadmap
+
+1. Completar la base (4 días)
+2. Núcleo de la propuesta (7 días)
+3. Diferenciador (5 días)
+4. Piloto y lanzamiento (12 días)
+
+📋 [Propuesta](docs/PROPUESTA.md) · [Especificación base](docs/SPEC.md) · [Plan](docs/PLAN.md) · [Planning](docs/PLANNING.md) · [Roadmap](docs/ROADMAP.md) · [Backlog](docs/BACKLOG.md) · [Estado del código](docs/ESTADO.md)
 
 ## 🤝 Contribuir
 
@@ -133,10 +169,6 @@ Leé la [guía de contribución](CONTRIBUTING.md) y el [código de conducta](COD
 
 Licencia MIT. Ver [LICENSE](LICENSE).
 
----
-
 <div align="center">
-
-Hecho por [Luiss2080](https://github.com/Luiss2080)
-
+  <sub>Hecho por Luiss2080 · Panel de flota con vencimientos y costo por kilómetro</sub>
 </div>
