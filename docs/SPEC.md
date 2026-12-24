@@ -68,10 +68,10 @@ Formato: **Dado** un contexto, **Cuando** el usuario hace algo, **Entonces** pas
 
 **Fase:** ver [PLANNING.md](PLANNING.md). **Funciona sin conexión.**
 
-- [ ] **Flujo principal:** Dado que la app tiene datos cargados, cuando cargo una lectura, entonces queda con fecha y actualiza el vehículo.
-- [ ] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-01, entonces la app lo impide o lo avisa: «No se acepta una lectura menor a la anterior».
-- [ ] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
-- [ ] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
+- [x] **Flujo principal:** Dado que la app tiene datos cargados, cuando cargo una lectura, entonces queda con fecha y actualiza el vehículo.
+- [x] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-01, entonces la app lo impide o lo avisa: «No se acepta una lectura menor a la anterior».
+- [x] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
+- [x] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
 
 ### HU-02 — Alertas de mantenimiento
 
@@ -79,10 +79,10 @@ Formato: **Dado** un contexto, **Cuando** el usuario hace algo, **Entonces** pas
 
 **Fase:** ver [PLANNING.md](PLANNING.md). **Funciona sin conexión.**
 
-- [ ] **Flujo principal:** Dado que la app tiene datos cargados, cuando un vehículo se acerca al kilometraje, entonces aparece como próximo o vencido.
-- [ ] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-02, entonces la app lo impide o lo avisa: «Registrar el servicio reinicia el contador».
-- [ ] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
-- [ ] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
+- [x] **Flujo principal:** Dado que la app tiene datos cargados, cuando un vehículo se acerca al kilometraje, entonces aparece como próximo o vencido.
+- [x] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-02, entonces la app lo impide o lo avisa: «Registrar el servicio reinicia el contador».
+- [x] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
+- [x] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
 
 ### HU-03 — Vencimiento de documentos
 
@@ -90,10 +90,10 @@ Formato: **Dado** un contexto, **Cuando** el usuario hace algo, **Entonces** pas
 
 **Fase:** ver [PLANNING.md](PLANNING.md). **Funciona sin conexión.**
 
-- [ ] **Flujo principal:** Dado que la app tiene datos cargados, cuando cargo seguro e inspección, entonces recibo aviso antes del vencimiento.
-- [ ] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-03, entonces la app lo impide o lo avisa: «Renovar cancela el aviso anterior».
-- [ ] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
-- [ ] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
+- [x] **Flujo principal:** Dado que la app tiene datos cargados, cuando cargo seguro e inspección, entonces recibo aviso antes del vencimiento.
+- [x] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-03, entonces la app lo impide o lo avisa: «Renovar cancela el aviso anterior».
+- [x] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
+- [x] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
 
 ### HU-04 — Gastos por vehículo
 
@@ -101,10 +101,10 @@ Formato: **Dado** un contexto, **Cuando** el usuario hace algo, **Entonces** pas
 
 **Fase:** ver [PLANNING.md](PLANNING.md). **Funciona sin conexión.**
 
-- [ ] **Flujo principal:** Dado que la app tiene datos cargados, cuando registro combustible o reparación, entonces queda con categoría y monto.
-- [ ] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-04, entonces la app lo impide o lo avisa: «No se aceptan montos en cero o negativos».
-- [ ] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
-- [ ] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
+- [x] **Flujo principal:** Dado que la app tiene datos cargados, cuando registro combustible o reparación, entonces queda con categoría y monto.
+- [x] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-04, entonces la app lo impide o lo avisa: «No se aceptan montos en cero o negativos».
+- [x] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
+- [x] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
 
 ### HU-05 — Costo por kilómetro
 
@@ -112,10 +112,10 @@ Formato: **Dado** un contexto, **Cuando** el usuario hace algo, **Entonces** pas
 
 **Fase:** ver [PLANNING.md](PLANNING.md). **Funciona sin conexión.**
 
-- [ ] **Flujo principal:** Dado que la app tiene datos cargados, cuando elijo un período, entonces veo gasto dividido entre km recorridos.
-- [ ] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-05, entonces la app lo impide o lo avisa: «Con menos de dos lecturas se indica que faltan datos».
-- [ ] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
-- [ ] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
+- [x] **Flujo principal:** Dado que la app tiene datos cargados, cuando elijo un período, entonces veo gasto dividido entre km recorridos.
+- [x] **Caso borde:** Dado el mismo contexto, cuando se intenta lo contrario de la regla RP-05, entonces la app lo impide o lo avisa: «Con menos de dos lecturas se indica que faltan datos».
+- [x] **Persistencia:** Dado que terminé la acción, cuando cierro y abro la app, entonces el resultado sigue ahí.
+- [x] **Validación:** Dado un dato obligatorio vacío, cuando intento guardar, entonces veo qué falta y no se guarda nada.
 
 ## 5. Pantallas y navegación
 - `app/index.tsx` — Lista principal.
@@ -169,10 +169,10 @@ Tablas actuales: `vehiculos`, `lecturas`, `servicios`, `documentos`. Cambios pre
 | Permiso denegado | Alternativa manual en cada función |
 
 ## 10. Criterios para lanzar la 1.0.0
-- [ ] Todas las historias aceptadas.
-- [ ] `npx tsc --noEmit` y `npm test` sin errores.
+- [x] Todas las historias aceptadas.
+- [x] `npx tsc --noEmit` y `npm test` sin errores.
 - [ ] APK probado en un teléfono limpio y en modo avión.
-- [ ] Respaldo y restauración probados.
+- [x] Respaldo y restauración probados.
 - [ ] Piloto de dos semanas sin errores que impidan trabajar.
 
 ## 11. Glosario

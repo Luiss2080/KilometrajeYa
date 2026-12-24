@@ -36,40 +36,40 @@
 
 **Fase:** 2 — Núcleo de la propuesta. **Estimación:** 2 días.
 
-- [ ] Dado que uso la app, cuando cargo una lectura, entonces queda con fecha y actualiza el vehículo.
-- [ ] Caso borde: No se acepta una lectura menor a la anterior.
+- [x] Dado que uso la app, cuando cargo una lectura, entonces queda con fecha y actualiza el vehículo.
+- [x] Caso borde: No se acepta una lectura menor a la anterior.
 
 ### HU-02 — Alertas de mantenimiento
 **Como** encargado de flota **quiero** alertas de mantenimiento **para** evitar averías.
 
 **Fase:** 2 — Núcleo de la propuesta. **Estimación:** 3 días.
 
-- [ ] Dado que uso la app, cuando un vehículo se acerca al kilometraje, entonces aparece como próximo o vencido.
-- [ ] Caso borde: Registrar el servicio reinicia el contador.
+- [x] Dado que uso la app, cuando un vehículo se acerca al kilometraje, entonces aparece como próximo o vencido.
+- [x] Caso borde: Registrar el servicio reinicia el contador.
 
 ### HU-03 — Vencimiento de documentos
 **Como** encargado de flota **quiero** vencimiento de documentos **para** no circular con papeles vencidos.
 
 **Fase:** 2 — Núcleo de la propuesta. **Estimación:** 2 días.
 
-- [ ] Dado que uso la app, cuando cargo seguro e inspección, entonces recibo aviso antes del vencimiento.
-- [ ] Caso borde: Renovar cancela el aviso anterior.
+- [x] Dado que uso la app, cuando cargo seguro e inspección, entonces recibo aviso antes del vencimiento.
+- [x] Caso borde: Renovar cancela el aviso anterior.
 
 ### HU-04 — Gastos por vehículo
 **Como** encargado de flota **quiero** gastos por vehículo **para** saber cuánto cuesta cada uno.
 
 **Fase:** 3 — Diferenciador. **Estimación:** 2 días.
 
-- [ ] Dado que uso la app, cuando registro combustible o reparación, entonces queda con categoría y monto.
-- [ ] Caso borde: No se aceptan montos en cero o negativos.
+- [x] Dado que uso la app, cuando registro combustible o reparación, entonces queda con categoría y monto.
+- [x] Caso borde: No se aceptan montos en cero o negativos.
 
 ### HU-05 — Costo por kilómetro
 **Como** encargado de flota **quiero** costo por kilómetro **para** comparar vehículos.
 
 **Fase:** 3 — Diferenciador. **Estimación:** 3 días.
 
-- [ ] Dado que uso la app, cuando elijo un período, entonces veo gasto dividido entre km recorridos.
-- [ ] Caso borde: Con menos de dos lecturas se indica que faltan datos.
+- [x] Dado que uso la app, cuando elijo un período, entonces veo gasto dividido entre km recorridos.
+- [x] Caso borde: Con menos de dos lecturas se indica que faltan datos.
 
 ## 5. Pantallas
 | Historia | Pantalla |
@@ -112,6 +112,6 @@ Guardar solo los datos necesarios, pedir consentimiento antes de usar datos de t
 | Un permiso denegado bloquea el uso | Toda función con cámara o ubicación tiene alternativa manual |
 
 ## 11. Criterios para lanzar
-- [ ] Todas las historias aceptadas.
-- [ ] Respaldo y restauración probados.
+- [x] Todas las historias aceptadas.
+- [x] Respaldo y restauración probados.
 - [ ] Piloto de dos semanas sin errores que impidan trabajar.

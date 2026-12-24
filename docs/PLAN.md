@@ -13,16 +13,16 @@ Panel de flota con vencimientos y costo por kilómetro.
 
 ## Fase 1. Completar la base
 - [ ] Probar la base en un teléfono
-- [ ] Editar y borrar registros
+- [x] Editar y borrar registros
 
 ## Fase 2. Núcleo de la propuesta
-- [ ] Registro de odómetro
-- [ ] Alertas de mantenimiento
-- [ ] Vencimiento de documentos
+- [x] Registro de odómetro
+- [x] Alertas de mantenimiento
+- [x] Vencimiento de documentos
 
 ## Fase 3. Diferenciador
-- [ ] Gastos por vehículo
-- [ ] Costo por kilómetro
+- [x] Gastos por vehículo
+- [x] Costo por kilómetro
 
 ## Fase 4. Piloto y lanzamiento
 - [ ] Piloto con 1 a 3 clientes
