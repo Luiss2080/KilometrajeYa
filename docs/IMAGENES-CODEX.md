@@ -1,5 +1,10 @@
 # Imágenes para generar con Codex — KilometrajeYa
 
+> **Estado (24/12/2026): todas las imágenes son PROVISIONALES.** Codex se quedó sin cupo; se generaron con Python y
+> Pillow (degradados esmeralda e íconos MaterialCommunityIcons, sin texto) en las mismas rutas y medidas. Cuando vuelva el
+> cupo, regenerarlas con los prompts de este archivo y reemplazar los PNG sin tocar el código.
+
+
 > Objetivo: que KilometrajeYa tenga el mismo acabado visual que **CrucePass**: logo 3D con escena, cabecera de login
 > con escena a la derecha y zona libre a la izquierda, pie de login con ola oscura, cabecera de inicio con curva,
 > ilustraciones de bienvenida y de estados vacíos uniformes, y un catálogo propio (tipos de vehículo, servicios de
