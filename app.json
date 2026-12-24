@@ -7,17 +7,35 @@
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "icon": "./assets/images/marca/app-icon.png",
+    "splash": {
+      "image": "./assets/images/marca/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#064E3B"
+    },
     "ios": {
-      "supportsTablet": false,
+      "supportsTablet": true,
       "bundleIdentifier": "com.luiss2080.kilometrajeya"
     },
     "android": {
-      "package": "com.luiss2080.kilometrajeya"
+      "package": "com.luiss2080.kilometrajeya",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/marca/adaptive-icon.png",
+        "backgroundColor": "#047857"
+      }
     },
     "plugins": [
       "expo-router",
-      "expo-notifications"
+      ["expo-notifications", { "color": "#10B981" }],
+      "expo-sqlite",
+      "expo-secure-store"
     ],
+    "web": {
+      "favicon": "./assets/images/marca/favicon.png",
+      "name": "KilometrajeYa",
+      "themeColor": "#064E3B",
+      "backgroundColor": "#F0FDF7"
+    },
     "experiments": {
       "typedRoutes": true
     }
