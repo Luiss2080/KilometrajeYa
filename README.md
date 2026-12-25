@@ -22,15 +22,15 @@
 
 **KilometrajeYa** es una app móvil para Android e iOS que funciona sin conexión: los datos quedan en el teléfono.
 
-**Para:** Empresas de reparto y transporte · **Estado:** en desarrollo (base programada y ejecutada en versión web, sin probar en teléfono)
+**Para:** Empresas de reparto y transporte · **Estado:** en desarrollo (HU-01 a HU-05 programadas y verificadas en la versión web, sin probar en teléfono)
 
 ## 🎬 Vista rápida
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%"><a href="docs/screenshots/inicio.png"><img src="docs/screenshots/inicio.png" width="100%" alt="Lista de registros de KilometrajeYa" /></a><br /><sub>Inicio</sub></td>
-    <td align="center" valign="top" width="33%"><a href="docs/screenshots/nuevo.png"><img src="docs/screenshots/nuevo.png" width="100%" alt="Formulario para registrar vehículo" /></a><br /><sub>Formulario</sub></td>
-    <td align="center" valign="top" width="33%"><a href="docs/screenshots/detalle.png"><img src="docs/screenshots/detalle.png" width="100%" alt="Detalle de un registro de KilometrajeYa" /></a><br /><sub>Detalle</sub></td>
+    <td align="center" valign="top" width="33%"><a href="docs/screenshots/app/cel_inicio.png"><img src="docs/screenshots/app/cel_inicio.png" width="100%" alt="Inicio de KilometrajeYa con lo más urgente de la flota" /></a><br /><sub>Inicio</sub></td>
+    <td align="center" valign="top" width="33%"><a href="docs/screenshots/app/cel_lectura-vehiculo-1.png"><img src="docs/screenshots/app/cel_lectura-vehiculo-1.png" width="100%" alt="Carga rápida del kilometraje" /></a><br /><sub>Cargar kilometraje</sub></td>
+    <td align="center" valign="top" width="33%"><a href="docs/screenshots/app/cel_vehiculo-1.png"><img src="docs/screenshots/app/cel_vehiculo-1.png" width="100%" alt="Ficha de un vehículo con su plan de mantenimiento" /></a><br /><sub>Ficha del vehículo</sub></td>
   </tr>
 </table>
 
