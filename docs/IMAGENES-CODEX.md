@@ -1,9 +1,11 @@
 # Imágenes para generar con Codex — KilometrajeYa
 
-> **Estado (24/12/2026): todas las imágenes son PROVISIONALES.** Codex se quedó sin cupo; se generaron con Python y
-> Pillow (degradados esmeralda e íconos MaterialCommunityIcons, sin texto) en las mismas rutas y medidas. Cuando vuelva el
-> cupo, regenerarlas con los prompts de este archivo y reemplazar los PNG sin tocar el código.
-
+> **Estado (25/12/2026): definitivas, dibujadas.** Codex no tuvo disponible su herramienta de imágenes, así que las
+> 48 imágenes de `assets/images/` se dibujaron como ilustraciones vectoriales SVG planas con volumen (degradados,
+> sombras y brillos) en la paleta esmeralda con acento naranja, sin texto, sin placas con caracteres ni emblemas, con
+> transparencia real donde corresponde, y se convirtieron a PNG en la misma ruta y medida. El favicon sale del ícono.
+> Ninguna es de Codex; si más adelante se quiere la versión 3D semirrealista, regenerarlas con los prompts de este
+> archivo y reemplazar los PNG sin tocar el código.
 
 > Objetivo: que KilometrajeYa tenga el mismo acabado visual que **CrucePass**: logo 3D con escena, cabecera de login
 > con escena a la derecha y zona libre a la izquierda, pie de login con ola oscura, cabecera de inicio con curva,
@@ -201,15 +203,15 @@ letras), `multa.png` (silbato y libreta), `otros.png` (caja de cartón con cinta
 
 ## Lista de control antes del commit
 
-- [ ] Sin texto, letras ni números en ninguna parte (tampoco en placas, bidones ni carteles).
-- [ ] Sin marcas ni emblemas de fabricantes.
-- [ ] Transparencia real donde se pide (canal alfa, sin fondo blanco ni cuadriculado).
-- [ ] Esquinas sin bordes negros; si quedan, se rellenan con el color de fondo.
-- [ ] Tamaño final exacto y menos de 500 KB.
-- [ ] El esmeralda es el verde dominante (no el #1E9B47 de CrucePass).
+- [x] Sin texto, letras ni números en ninguna parte (tampoco en placas, bidones ni carteles).
+- [x] Sin marcas ni emblemas de fabricantes.
+- [x] Transparencia real donde se pide (canal alfa, sin fondo blanco ni cuadriculado).
+- [x] Esquinas sin bordes negros; si quedan, se rellenan con el color de fondo.
+- [x] Tamaño final exacto y menos de 500 KB.
+- [x] El esmeralda es el verde dominante (no el #1E9B47 de CrucePass).
 
 ## Inventario
 
 | Archivo | Estado |
 |---|---|
-| Todas las de este documento | Pendientes de generar |
+| Todas las de este documento (48) | Dibujadas (SVG), definitivas |
