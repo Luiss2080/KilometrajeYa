@@ -8,10 +8,10 @@ import { useTema } from '../../ui/tema';
 
 export type Porcion = { clave: string; etiqueta: string; valor: number; color: string };
 
-type Props = { datos: Porcion[]; tamano?: number; grosor?: number; centro: string; subtitulo?: string; descripcion: string };
+type Props = { datos: Porcion[]; tamano?: number; grosor?: number; centro: string; subtitulo?: string; descripcion: string; formato?: (n: number) => string };
 
 /** Dona que se dibuja girando al aparecer, con total en el centro y leyenda al lado. */
-export function GraficoDona({ datos, tamano = 150, grosor = 20, centro, subtitulo, descripcion }: Props) {
+export function GraficoDona({ datos, tamano = 150, grosor = 20, centro, subtitulo, descripcion, formato = String }: Props) {
   const p = useProgreso(1000, datos.map((d) => d.valor).join(','));
   const { c: tema } = useTema();
   const r = (tamano - grosor) / 2;
@@ -20,7 +20,7 @@ export function GraficoDona({ datos, tamano = 150, grosor = 20, centro, subtitul
   // Dónde empieza cada porción (fracción acumulada de las anteriores).
   const inicios = datos.map((_, i) => datos.slice(0, i).reduce((a, d) => a + d.valor / total, 0));
   return (
-    <View className="flex-row items-center gap-[18px] flex-wrap justify-center" accessible accessibilityRole="image" accessibilityLabel={`${descripcion}: ${datos.map((d) => `${d.etiqueta} ${d.valor}`).join(', ')}`}>
+    <View className="flex-row items-center gap-[18px] flex-wrap justify-center" accessible accessibilityRole="image" accessibilityLabel={`${descripcion}: ${datos.map((d) => `${d.etiqueta} ${formato(d.valor)}`).join(', ')}`}>
       <View style={{ width: tamano, height: tamano }}>
         <Svg width={tamano} height={tamano} style={{ transform: [{ rotate: '-90deg' }] }}>
           <G>
@@ -54,7 +54,7 @@ export function GraficoDona({ datos, tamano = 150, grosor = 20, centro, subtitul
         {datos.map((d) => (
           <View key={d.clave} className="flex-row items-center justify-between gap-[8px]">
             <Punto color={d.color} texto={d.etiqueta} />
-            <Text className="text-[14px] font-extrabold text-tinta dark:text-noche-tinta">{d.valor}</Text>
+            <Text className="text-[14px] font-extrabold text-tinta dark:text-noche-tinta">{formato(d.valor)}</Text>
           </View>
         ))}
       </View>

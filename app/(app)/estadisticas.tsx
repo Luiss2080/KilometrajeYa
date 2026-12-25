@@ -119,7 +119,7 @@ export default function Estadisticas() {
               <Aparece indice={3}>
                 <Hoja relleno={espacios.xl} style={{ gap: espacios.l }}>
                   <TituloSeccion titulo="Gasto por categoría" subtitulo={`Últimos ${meses} meses`} icono="pie-chart" />
-                  {porciones.length === 0 ? <Aviso plano imagen={vacios.gastos} mensaje="Todavía no hay gastos en el período." /> : <GraficoDona datos={porciones} centro={formatearMontoCorto(gasto)} subtitulo="en total" descripcion="Gasto por categoría" />}
+                  {porciones.length === 0 ? <Aviso plano imagen={vacios.gastos} mensaje="Todavía no hay gastos en el período." /> : <GraficoDona datos={porciones} centro={formatearMontoCorto(gasto)} subtitulo="en total" descripcion="Gasto por categoría" formato={formatearMonto} />}
                 </Hoja>
               </Aparece>
               <Aparece indice={4}>
