@@ -46,3 +46,21 @@ Revisión propia al cerrar la versión con la fórmula CrucePass (diciembre 2026
 | ESTADO | Siguiente: editar/borrar, HU-01..HU-05 | Ver arriba | Hecho |
 
 Los ítems hechos están marcados con `[x]` en PLAN, ESTADO, PLANNING, SPEC, PRUEBAS y PROPUESTA.
+
+## Revisión final BRIEF7
+
+Revisión en pantalla contra CrucePass (celular 412×915 y tablet 820×1180, claro y oscuro) con el encargado y el
+conductor. El eslogan del login («El mantenimiento de tu flota, siempre a tiempo») se lee bien en modo oscuro: va
+en tinta oscura sobre la ilustración clara, que no cambia con el tema.
+
+| Hallazgo | Nivel | Arreglo |
+|---|---|---|
+| Franja blanca bajo la tarjeta del login en modo oscuro: el pie tenía fondo blanco | Alto | `pie-login.png` con fondo transparente (se ve igual en claro) |
+| Total del filtro de Gastos en verde oscuro sobre fondo oscuro | Medio | Toma el color de marca del tema |
+| «Bs 53.111,08» partido en dos líneas en las tarjetas de Estadísticas | Medio | Los montos largos bajan a 20 px |
+| La leyenda del gasto por categoría mostraba «34081.08» sin formato | Medio | Montos con formato Bs |
+| El diálogo de salida de Inicio decía «Aceptar» | Bajo | Dice «Cerrar sesión», como en Ajustes y Perfil |
+
+Acción real comprobada: registro de un gasto de lavado (el total del mes subió de Bs 5.902,42 a Bs 5.947,42).
+Permisos: el conductor que abre por URL equipo, costo por km, alta de vehículo o respaldo ve «Esta sección no es
+para tu rol». Sin errores de consola.
