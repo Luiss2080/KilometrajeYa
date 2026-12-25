@@ -22,11 +22,13 @@ import { volver } from '../../src/lib/navegacion';
 import { PERIODOS, rangoPeriodo, type ClavePeriodo } from '../../src/lib/periodos';
 import { filtroVehiculo, usePermiso, useSesion } from '../../src/lib/sesion';
 import { vacios } from '../../src/ui/imagenes';
+import { useTema } from '../../src/ui/tema';
 import { colores, espacios } from '../../src/ui/tokens';
 
 /** HU-04: gastos con filtros por vehículo, categoría, período y búsqueda; total del filtro y exportar CSV. */
 export default function Gastos() {
   const db = useSQLiteContext();
+  const { c } = useTema();
   const router = useRouter();
   const dialogos = useDialogos();
   const sesion = useSesion();
@@ -95,7 +97,7 @@ export default function Gastos() {
         <Aparece>
           <Hoja acento style={{ gap: espacios.s }}>
             <Text className="text-[12px] font-extrabold text-oscuro dark:text-noche-marca uppercase tracking-[0.5px]">Total del filtro</Text>
-            <Contador valor={total} formato={formatearMonto} style={{ fontSize: 32, fontWeight: '900', color: colores.oscuro }} accessibilityLabel={`Total ${formatearMonto(total)}`} />
+            <Contador valor={total} formato={formatearMonto} style={{ fontSize: 32, fontWeight: '900', color: c.marca }} accessibilityLabel={`Total ${formatearMonto(total)}`} />
             <Text className="text-[13px] text-gris dark:text-noche-gris">{lista.length} {lista.length === 1 ? 'gasto' : 'gastos'} · {fechaCorta(rango.desde === '1900-01-01' ? lista[lista.length - 1]?.fecha : rango.desde)} al {fechaCorta(rango.hasta)}</Text>
           </Hoja>
         </Aparece>
