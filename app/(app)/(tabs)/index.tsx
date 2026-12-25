@@ -32,7 +32,7 @@ export default function Inicio() {
   const { datos, error, recargar } = useDatos(() => cargarInicio(db, filtro, hoy, sesion), [db, filtro, hoy, sesion]);
 
   async function salir() {
-    const ok = await dialogos.confirmar({ titulo: '¿Cerrar sesión?', mensaje: 'Los datos quedan guardados en este teléfono.', icono: 'log-out-outline' });
+    const ok = await dialogos.confirmar({ titulo: '¿Cerrar sesión?', mensaje: 'Los datos quedan guardados en este teléfono.', icono: 'log-out-outline', textoAceptar: 'Cerrar sesión' });
     if (ok) await cerrarSesion();
   }
 
