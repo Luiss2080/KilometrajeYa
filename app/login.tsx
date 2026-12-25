@@ -120,11 +120,11 @@ export default function Login() {
               <EscalaTexto.Provider value={1}>
                 <View className={`flex-row items-center ${compacto ? 'gap-[8px]' : 'gap-[10px]'}`}>
                   <Image source={marca.icono} style={[estilos.logo, compacto && estilos.logoCompacto]} />
-                  <Text className={`${compacto ? 'text-[20px]' : 'text-[25px]'} font-black text-profundo dark:text-noche-marca -tracking-[0.5px]`}>
+                  <Text className={`${compacto ? 'text-[20px]' : 'text-[25px]'} font-black text-profundo -tracking-[0.5px]`}>
                     Kilometraje<Text style={{ color: colores.primario }}>Ya</Text>
                   </Text>
                 </View>
-                <Text className={`mt-[6px] ${compacto ? 'text-[13px] leading-[17px]' : 'text-[14px] leading-[19px]'} font-bold text-tinta dark:text-noche-tinta`}>El mantenimiento de tu flota, siempre a tiempo</Text>
+                <Text className={`mt-[6px] ${compacto ? 'text-[13px] leading-[17px]' : 'text-[14px] leading-[19px]'} font-bold text-tinta`}>El mantenimiento de tu flota, siempre a tiempo</Text>
               </EscalaTexto.Provider>
             </View>
           </View>
@@ -214,7 +214,7 @@ export default function Login() {
           <View style={{ flex: 1 }} />
           <View className="mt-[16px]">
             <ImagenAncha source={cabeceras.pieLogin} proporcion={cabeceras.proporcionPie} accessibilityIgnoresInvertColors />
-            {/* Continúa el degradado del pie para que el lema y las redes queden sobre el fondo oscuro. */}
+            {/* Continúa el color del pie del pie para que el lema y las redes queden sobre el fondo oscuro. */}
             <LinearGradient colors={['#064E3B', '#064E3B']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={{ height: 64 + bottom }} />
             <View className="absolute left-0 right-0 bottom-0 top-[64px] items-center justify-center gap-[6px]" style={{ paddingBottom: bottom }}>
               <Text className="text-white text-[15px] font-extrabold tracking-[0.2px]">Ningún servicio se pasa de kilometraje</Text>
