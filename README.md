@@ -28,10 +28,10 @@
 ## 🎬 Vista rápida
 
 <p align="center">
-  <a href="docs/screenshots/app/cel_inicio.png"><img src="docs/screenshots/app/cel_inicio.png" width="300" alt="Inicio de KilometrajeYa con 10 cosas que piden atención, accesos rápidos a km, servicio, gasto y costo por km, y la barra de navegación" /></a>
+  <img src="docs/screenshots/app/tab_inicio.png" width="85%" alt="Inicio de KilometrajeYa en pantalla ancha (tableta 820×1180): 10 cosas que piden atención, accesos rápidos y avisos urgentes" />
 </p>
 
-<sub>Capturas reales de la app ejecutada en su versión web (Chromium headless, 390×844 a doble densidad) con los datos de la semilla de desarrollo.</sub>
+<sub>Capturas reales de la app ejecutada en su versión web (Chromium headless; la imagen central en tableta 820×1180, el resto en celular 390×844 a doble densidad) con los datos de la semilla de desarrollo.</sub>
 
 **Funcionalidades**
 
